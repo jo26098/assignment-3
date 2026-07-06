@@ -1,4 +1,4 @@
-pos_int = int(input("Please enter a positive integer:"))
+pos_int = int(input("Please enter a positive integer: "))
 print("The factors of", pos_int, "are:")
 count = pos_int
 while count > 0:
